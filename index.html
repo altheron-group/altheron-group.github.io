@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050914">
+<meta name="description" content="ALTHÉRON GROUP — DIGITAL PRODUCTS & SOLUTIONS. Criamos. Simplificamos. Transformamos. Produtos digitais, softwares e soluções tecnológicas.">
+<title>ALTHÉRON GROUP | Digital Products &amp; Solutions</title>
+
+<style>
+:root {
+  --bg:#050914;
+  --panel:#0b1425;
+  --panel2:#101d32;
+  --blue:#1677ff;
+  --cyan:#21d4fd;
+  --white:#f4f8ff;
+  --muted:#91a2bb;
+  --border:rgba(90,160,255,.18);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+
+body{
+  background:
+    radial-gradient(ellipse at 50% -15%,rgba(0,110,255,.20),transparent 48%),
+    var(--bg);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  min-height:100vh;
+}
+
+a{color:inherit;text-decoration:none}
+
+.container{
+  width:min(1120px,92%);
+  margin:auto;
+}
+
+header{
+  border-bottom:1px solid var(--border);
+  background:rgba(5,9,20,.82);
+  backdrop-filter:blur(18px);
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.nav{
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:11px;
+}
+
+.logo{
+  width:42px;
+  height:42px;
+  border-radius:13px;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(135deg,#0875ff,#20d7fa);
+  color:white;
+  font-weight:900;
+  font-size:22px;
+  box-shadow:0 0 25px rgba(20,140,255,.32);
+}
+
+.brand-name{
+  font-weight:900;
+  letter-spacing:1.7px;
+  font-size:14px;
+}
+
+.brand-sub{
+  font-size:9px;
+  letter-spacing:2px;
+  color:var(--cyan);
+  margin-top:4px;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:25px;
+  color:var(--muted);
+  font-size:12px;
+}
+
+.nav-links a:hover{color:var(--cyan)}
+
+.hero{
+  padding:90px 0 75px;
+  text-align:center;
+  position:relative;
+}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  border:1px solid var(--border);
+  border-radius:30px;
+  padding:9px 15px;
+  color:var(--cyan);
+  font-size:10px;
+  letter-spacing:2px;
+  background:rgba(20,100,200,.08);
+}
+
+.dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--cyan);
+  box-shadow:0 0 12px var(--cyan);
+}
+
+.hero h1{
+  font-size:clamp(37px,7vw,72px);
+  line-height:1.04;
+  letter-spacing:-2.5px;
+  margin:27px auto 20px;
+  max-width:850px;
+}
+
+.gradient{
+  background:linear-gradient(90deg,#fff,#66caff,#2384ff);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.hero p{
+  color:var(--muted);
+  max-width:570px;
+  margin:auto;
+  line-height:1.8;
+  font-size:15px;
+}
+
+.hero-actions{
+  margin-top:30px;
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:14px 21px;
+  border-radius:10px;
+  font-weight:800;
+  font-size:11px;
+  letter-spacing:.7px;
+  display:inline-block;
+  transition:.2s;
+}
+
+.btn-primary{
+  color:#fff;
+  background:linear-gradient(110deg,#086cff,#13b9ee);
+  box-shadow:0 8px 30px rgba(0,115,255,.25);
+}
+
+.btn-secondary{
+  border:1px solid var(--border);
+  background:#0b1425;
+}
+
+.btn:hover{transform:translateY(-2px)}
+
+.section{
+  padding:35px 0 85px;
+}
+
+.section-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:15px;
+  margin-bottom:25px;
+}
+
+.kicker{
+  color:var(--cyan);
+  font-size:10px;
+  letter-spacing:2.5px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+.section h2{
+  font-size:clamp(25px,4vw,36px);
+  letter-spacing:-1px;
+}
+
+.section-description{
+  color:var(--muted);
+  font-size:12px;
+  margin-top:9px;
+}
+
+.catalog{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+}
+
+.product{
+  min-width:0;
+  border:1px solid var(--border);
+  border-radius:17px;
+  overflow:hidden;
+  background:linear-gradient(145deg,rgba(17,34,58,.96),rgba(7,14,28,.98));
+  transition:.25s;
+}
+
+.product:hover{
+  transform:translateY(-4px);
+  border-color:rgba(33,212,253,.55);
+  box-shadow:0 15px 40px rgba(0,100,255,.12);
+}
+
+.cover{
+  height:175px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:15px;
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 50% 45%,rgba(26,147,255,.35),transparent 55%),
+    linear-gradient(135deg,#0b2850,#071020 75%);
+}
+
+.cover:before{
+  content:"";
+  position:absolute;
+  width:190px;height:190px;
+  border:1px solid rgba(65,190,255,.22);
+  border-radius:50%;
+  box-shadow:0 0 50px rgba(0,130,255,.13);
+}
+
+.cover-inner{position:relative;z-index:1}
+
+.cover-icon{
+  font-size:35px;
+  margin-bottom:10px;
+  filter:drop-shadow(0 0 12px #168bff);
+}
+
+.cover h3{
+  font-size:clamp(16px,3vw,23px);
+  letter-spacing:1.5px;
+  font-weight:900;
+}
+
+.cover span{
+  color:#72caff;
+  font-size:9px;
+  letter-spacing:2px;
+  display:block;
+  margin-top:7px;
+}
+
+.product-body{padding:18px}
+
+.product-tag{
+  color:var(--cyan);
+  font-size:9px;
+  letter-spacing:1.5px;
+  font-weight:bold;
+}
+
+.product-body h3{
+  font-size:18px;
+  margin:10px 0;
+}
+
+.product-body p{
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.65;
+  min-height:58px;
+}
+
+.product-bottom{
+  border-top:1px solid var(--border);
+  margin-top:17px;
+  padding-top:15px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+}
+
+.price{
+  font-size:19px;
+  font-weight:900;
+}
+
+.price small{
+  display:block;
+  font-size:9px;
+  color:var(--muted);
+  font-weight:normal;
+  margin-top:3px;
+}
+
+.product-button{
+  border:0;
+  background:linear-gradient(110deg,#0874ff,#13b9ed);
+  color:white;
+  border-radius:8px;
+  padding:12px 13px;
+  font-size:9px;
+  font-weight:900;
+  letter-spacing:.5px;
+}
+
+.about{
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  background:linear-gradient(110deg,rgba(12,35,65,.45),rgba(5,9,20,.4));
+  padding:65px 0;
+}
+
+.about-content{
+  max-width:760px;
+}
+
+.about h2{
+  font-size:30px;
+  margin-bottom:17px;
+}
+
+.about p{
+  color:var(--muted);
+  line-height:1.8;
+  font-size:14px;
+}
+
+.support{
+  padding:65px 0;
+  text-align:center;
+}
+
+.support p{
+  color:var(--muted);
+  font-size:13px;
+  margin:12px auto 23px;
+  line-height:1.7;
+}
+
+.support-links{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+footer{
+  border-top:1px solid var(--border);
+  padding:30px 0;
+  background:#040711;
+}
+
+.footer-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.footer-copy{
+  color:var(--muted);
+  font-size:10px;
+  line-height:1.7;
+}
+
+.guidelines{
+  border-top:1px solid var(--border);
+  margin-top:22px;
+  padding-top:17px;
+  color:#71839e;
+  font-size:9px;
+  line-height:1.8;
+}
+
+@media(max-width:600px){
+  .nav{min-height:66px}
+  .nav-links{gap:12px;font-size:10px}
+  .brand-name{font-size:12px}
+  .brand-sub{font-size:8px}
+  .logo{width:36px;height:36px}
+  .hero{padding:65px 0 55px}
+  .hero h1{letter-spacing:-1.5px}
+  .hero p{font-size:13px}
+  .section{padding-bottom:60px}
+  .catalog{gap:10px}
+  .cover{height:125px;padding:8px}
+  .cover-icon{font-size:26px}
+  .cover h3{font-size:14px;letter-spacing:.5px}
+  .cover span{font-size:7px;letter-spacing:1px}
+  .product-body{padding:11px}
+  .product-body h3{font-size:14px}
+  .product-body p{font-size:10px;min-height:78px}
+  .product-bottom{align-items:flex-start;flex-direction:column}
+  .price{font-size:17px}
+  .product-button{width:100%;padding:11px 5px}
+  .section-top{align-items:flex-start;flex-direction:column}
+  .about{padding:48px 0}
+  .about h2{font-size:25px}
+}
+
+/* ALTHERON PREMIUM UPGRADE */
+
+body {
+ background:
+ radial-gradient(ellipse at 50% -10%,rgba(0,115,255,.32),transparent 48%),
+ radial-gradient(ellipse at 100% 50%,rgba(0,210,255,.09),transparent 38%),
+ #030713;
+}
+
+header {
+ background:rgba(3,7,19,.94);
+ border-bottom:1px solid rgba(30,160,255,.35);
+ box-shadow:0 8px 35px rgba(0,0,0,.4);
+}
+
+.logo {
+ box-shadow:0 0 28px rgba(0,145,255,.55);
+ border:1px solid rgba(120,210,255,.45);
+}
+
+.hero {
+ padding-top:105px;
+ padding-bottom:95px;
+}
+
+.hero h1 {
+ text-shadow:0 0 45px rgba(0,130,255,.25);
+}
+
+.gradient {
+ background:linear-gradient(100deg,#ffffff,#67d8ff,#1682ff,#ffffff);
+ background-size:220% auto;
+ -webkit-background-clip:text;
+ background-clip:text;
+ color:transparent;
+}
+
+.eyebrow {
+ border-color:rgba(40,180,255,.4);
+ box-shadow:0 0 25px rgba(0,135,255,.16);
+}
+
+.btn-primary {
+ background:linear-gradient(110deg,#0759e8,#087eff,#16c9ed);
+ box-shadow:0 8px 28px rgba(0,115,255,.35);
+}
+
+.section {
+ padding-top:55px;
+}
+
+.product {
+ position:relative;
+ overflow:hidden;
+ border:1px solid rgba(65,155,255,.35);
+ border-radius:19px;
+ background:linear-gradient(145deg,#142744,#080f20 75%);
+ box-shadow:0 15px 40px rgba(0,0,0,.35),
+ inset 0 1px 0 rgba(255,255,255,.07);
+ transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+
+.product:hover {
+ transform:translateY(-7px);
+ border-color:#22caff;
+ box-shadow:0 20px 50px rgba(0,110,255,.24),
+ 0 0 20px rgba(0,180,255,.10);
+}
+
+.cover {
+ height:205px;
+ background:
+ radial-gradient(circle at 50% 45%,rgba(25,150,255,.48),transparent 48%),
+ linear-gradient(135deg,#12376c,#071020 78%);
+ border-bottom:1px solid rgba(55,175,255,.35);
+}
+
+.cover:before {
+ width:220px;
+ height:220px;
+ border-color:rgba(75,195,255,.38);
+ box-shadow:0 0 75px rgba(0,125,255,.25),
+ inset 0 0 35px rgba(0,125,255,.12);
+}
+
+.cover-icon {
+ font-size:44px;
+ filter:drop-shadow(0 0 17px #159cff);
+}
+
+.cover h3 {
+ text-shadow:0 0 20px rgba(35,160,255,.45);
+}
+
+.product-body {
+ padding:21px;
+}
+
+.product-tag {
+ color:#5ddcff;
+ letter-spacing:1.7px;
+}
+
+.product-body h3 {
+ font-size:20px;
+}
+
+.product-body p {
+ line-height:1.8;
+}
+
+.product-bottom {
+ border-color:rgba(80,160,255,.22);
+}
+
+.price {
+ color:#fff;
+ text-shadow:0 0 18px rgba(0,145,255,.25);
+}
+
+.product-button {
+ border:1px solid rgba(120,220,255,.35);
+ box-shadow:0 5px 20px rgba(0,115,255,.3);
+ cursor:pointer;
+ transition:.2s;
+}
+
+.product-button:hover {
+ filter:brightness(1.2);
+ transform:translateY(-2px);
+}
+
+/* SELO DOURADO PARA PRODUTOS PREMIUM */
+.product.premium::before {
+ content:"★ PREMIUM";
+ position:absolute;
+ top:13px;
+ left:13px;
+ z-index:5;
+ padding:9px 13px;
+ border-radius:5px;
+ border:1px solid #f5d98d;
+ color:#fff3cb;
+ background:linear-gradient(135deg,#80500c,#d9aa45,#8b5a12);
+ box-shadow:0 5px 22px rgba(220,170,60,.4);
+ font-size:10px;
+ font-weight:900;
+ letter-spacing:1.5px;
+}
+
+.about {
+ background:
+ radial-gradient(ellipse at 15% 50%,rgba(0,110,255,.15),transparent 55%),
+ linear-gradient(110deg,rgba(12,35,65,.7),rgba(5,9,20,.7));
+}
+
+.support {
+ background:radial-gradient(ellipse at 50% 100%,rgba(0,115,255,.13),transparent 55%);
+}
+
+footer {
+ background:#02050d;
+ border-top:1px solid rgba(45,140,255,.28);
+}
+
+@media(max-width:600px) {
+ .hero {padding-top:70px;padding-bottom:65px}
+ .cover {height:145px}
+ .product-body {padding:12px}
+ .product-body h3 {font-size:15px}
+ .product-body p {font-size:10px}
+ .product.premium::before {
+  top:7px;left:7px;padding:6px 8px;font-size:8px;
+ }
+}
+
+
+/* ALTHERON GROUP GOLD ELITE 0.0.5 */
+
+:root {
+  --bg:#080807;
+  --panel:#12110e;
+  --panel2:#19160f;
+  --blue:#c49a45;
+  --cyan:#f0d18a;
+  --white:#fff8e9;
+  --muted:#b6aa91;
+  --border:rgba(207,166,83,.25);
+}
+
+body {
+  color:var(--white);
+  background:
+    radial-gradient(ellipse at 50% -15%,rgba(174,126,38,.20),transparent 48%),
+    radial-gradient(ellipse at 100% 55%,rgba(180,133,49,.07),transparent 38%),
+    #080807;
+}
+
+header {
+  background:rgba(8,8,7,.96);
+  border-bottom:1px solid rgba(207,166,83,.4);
+  box-shadow:0 8px 35px rgba(0,0,0,.55);
+}
+
+.logo {
+  background:linear-gradient(135deg,#805713,#e8c36c,#a87920);
+  color:#171006;
+  border:1px solid #f4d88e;
+  box-shadow:0 0 22px rgba(210,166,75,.28);
+}
+
+.brand-name {
+  color:#f1d18a;
+  text-shadow:0 0 18px rgba(210,166,75,.15);
+}
+
+.brand-sub {
+  color:#b99752;
+}
+
+.gold-navigation {
+  display:flex;
+  align-items:center;
+  gap:clamp(10px,2vw,24px);
+}
+
+.gold-navigation a {
+  color:#d9c9a5;
+  transition:.2s;
+}
+
+.gold-navigation a:hover {
+  color:#ffdc91;
+  text-shadow:0 0 14px rgba(224,183,92,.45);
+}
+
+.gold-navigation .nav-icon {
+  display:grid;
+  place-items:center;
+  width:34px;
+  height:34px;
+  color:#e5c16e;
+  border:1px solid rgba(213,173,91,.28);
+  border-radius:10px;
+  background:rgba(183,133,40,.08);
+}
+
+.nav-icon svg {
+  width:20px;
+  height:20px;
+}
+
+.gold-navigation .nav-icon:hover {
+  border-color:#e6bd64;
+  background:rgba(190,144,52,.18);
+}
+
+.hero {
+  background:
+    radial-gradient(ellipse at 50% 60%,rgba(164,113,28,.13),transparent 55%);
+}
+
+.hero h1 {
+  text-shadow:0 0 35px rgba(204,158,65,.16);
+}
+
+.gradient {
+  background:linear-gradient(100deg,#fff5d9,#e9c16b,#fff0bf,#b98a36);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.eyebrow {
+  color:#e8c77d;
+  border-color:rgba(213,173,91,.42);
+  background:rgba(165,119,38,.10);
+  box-shadow:0 0 22px rgba(192,145,50,.10);
+}
+
+.dot {
+  background:#e9c36d;
+  box-shadow:0 0 12px #e9c36d;
+}
+
+.btn-primary,
+.product-button {
+  color:#1b1306;
+  background:linear-gradient(120deg,#987022,#e5bf68 48%,#b88935);
+  border:1px solid rgba(255,231,168,.65);
+  box-shadow:0 6px 24px rgba(179,131,39,.22),
+             inset 0 1px 0 rgba(255,255,255,.30);
+}
+
+.btn-primary:hover,
+.product-button:hover {
+  filter:brightness(1.12);
+}
+
+.btn-secondary {
+  color:#e8d3a5;
+  border:1px solid rgba(205,165,82,.38);
+  background:#15120c;
+}
+
+.section h2 {
+  color:#f5e5c2;
+}
+
+.kicker {
+  color:#d8b15d;
+}
+
+.catalog {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+.product {
+  position:relative;
+  overflow:hidden;
+  border:1px solid rgba(198,153,63,.48);
+  border-radius:17px;
+  background:linear-gradient(145deg,#201a10,#100e0a 78%);
+  box-shadow:0 14px 38px rgba(0,0,0,.4),
+             inset 0 1px 0 rgba(255,229,166,.08);
+  transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+
+.product:hover {
+  transform:translateY(-6px);
+  border-color:#e3bb64;
+  box-shadow:0 18px 42px rgba(171,124,36,.18),
+             0 0 22px rgba(220,174,79,.08);
+}
+
+.cover {
+  background:
+    radial-gradient(circle at 50% 45%,rgba(204,157,62,.30),transparent 50%),
+    linear-gradient(135deg,#30230f,#100e09 78%);
+  border-bottom:1px solid rgba(208,166,80,.34);
+}
+
+.cover:before {
+  border-color:rgba(224,185,100,.30);
+  box-shadow:0 0 65px rgba(197,147,49,.16);
+}
+
+.cover-icon {
+  filter:drop-shadow(0 0 13px #d5a847);
+}
+
+.cover span,
+.product-tag {
+  color:#e5c16f;
+}
+
+.product-tag {
+  border:1px solid rgba(213,173,91,.22);
+  background:rgba(184,137,47,.09);
+  padding:5px 8px;
+  border-radius:5px;
+}
+
+.product-body h3 {
+  color:#fff1d2;
+}
+
+.product-body p {
+  color:#b9ad96;
+}
+
+.product-bottom {
+  border-color:rgba(201,157,71,.25);
+}
+
+.price {
+  color:#f2d28c;
+  text-shadow:0 0 14px rgba(220,174,79,.13);
+}
+
+.product.premium::before {
+  content:"★ PREMIUM";
+  position:absolute;
+  top:12px;
+  left:12px;
+  z-index:5;
+  padding:8px 12px;
+  border:1px solid #f7dc9a;
+  border-radius:5px;
+  color:#211707;
+  background:linear-gradient(135deg,#a8751d,#f4d47e 52%,#b17d24);
+  box-shadow:0 5px 22px rgba(219,169,65,.34);
+  font-size:9px;
+  font-weight:900;
+  letter-spacing:1.3px;
+}
+
+.about {
+  background:
+    radial-gradient(ellipse at 15% 50%,rgba(178,128,38,.12),transparent 55%),
+    linear-gradient(110deg,rgba(35,26,12,.65),rgba(8,8,7,.85));
+  border-color:rgba(202,158,74,.24);
+}
+
+.about h2,
+.support h2 {
+  color:#f4dfb2;
+}
+
+.support {
+  background:radial-gradient(ellipse at 50% 100%,rgba(180,130,39,.12),transparent 55%);
+}
+
+footer {
+  background:#050504;
+  border-top:1px solid rgba(207,166,83,.32);
+}
+
+.guidelines {
+  border-color:rgba(207,166,83,.2);
+  color:#aa9a7a;
+}
+
+@media(max-width:700px) {
+  .nav {
+    flex-wrap:wrap;
+    padding:10px 0;
+  }
+
+  .gold-navigation {
+    width:100%;
+    justify-content:space-between;
+    gap:7px;
+    padding:7px 0 3px;
+  }
+
+  .gold-navigation a {
+    font-size:10px;
+  }
+
+  .gold-navigation .nav-icon {
+    width:30px;
+    height:30px;
+  }
+
+  .nav-icon svg {
+    width:17px;
+    height:17px;
+  }
+
+  .catalog {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+
+  .cover {
+    height:135px;
+  }
+
+  .product-body {
+    padding:11px;
+  }
+
+  .product-body h3 {
+    font-size:14px;
+  }
+
+  .product-body p {
+    font-size:10px;
+  }
+
+  .product.premium::before {
+    top:7px;
+    left:7px;
+    padding:6px 8px;
+    font-size:8px;
+  }
+}
+
+</style>
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ALTHÉRON GROUP">
+<meta property="og:title" content="ALTHÉRON GROUP | Digital Products &amp; Solutions">
+<meta property="og:description" content="ALTHÉRON GROUP — DIGITAL PRODUCTS & SOLUTIONS. Criamos. Simplificamos. Transformamos. Produtos digitais, softwares e soluções tecnológicas.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ALTHÉRON GROUP">
+<meta name="twitter:description" content="ALTHÉRON GROUP — DIGITAL PRODUCTS & SOLUTIONS. Criamos. Simplificamos. Transformamos. Produtos digitais, softwares e soluções tecnológicas.">
+
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#">
+      <div class="logo">A</div>
+      <div>
+        <div class="brand-name">ALTHÉRON GROUP</div>
+        <div class="brand-sub">DIGITAL PRODUCTS & SOLUTIONS</div>
+      </div>
+    </a>
+
+    
+<nav class="nav-links gold-navigation">
+  <a href="#inicio">Início</a>
+  <a href="#produtos">Produtos</a>
+  <a href="#empresa">Sobre</a>
+  <a href="#suporte">Suporte</a>
+
+  <a class="nav-icon cart-icon" href="#produtos"
+     aria-label="Carrinho de compras" title="Carrinho de compras">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M3 3h2l2.2 11.2a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 8H6"
+       fill="none" stroke="currentColor" stroke-width="1.7"
+       stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="10" cy="20" r="1.4" fill="currentColor"/>
+      <circle cx="18" cy="20" r="1.4" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <a class="nav-icon support-icon"
+     href="https://wa.me/5549991566614"
+     target="_blank" rel="noopener"
+     aria-label="Atendimento pelo WhatsApp" title="Atendimento">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="8" r="4"
+       fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M4.5 21c.5-4.2 3.2-6.5 7.5-6.5s7 2.3 7.5 6.5"
+       fill="none" stroke="currentColor" stroke-width="1.7"
+       stroke-linecap="round"/>
+    </svg>
+  </a>
+</nav>
+
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="eyebrow"><span class="dot"></span> DIGITAL PRODUCTS & SOLUTIONS</div>
+
+      <h1>
+        Ideias que evoluem.<br>
+        <span class="gradient">Possibilidades sem limites.</span>
+      </h1>
+
+      <p>
+        Criamos produtos digitais pensados para simplificar tarefas,
+        desenvolver possibilidades e transformar ideias em soluções úteis.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#produtos" class="btn btn-primary">EXPLORAR PRODUTOS</a>
+        <a href="#empresa" class="btn btn-secondary">CONHEÇA A EMPRESA</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" id="produtos">
+    <div class="section-top">
+      <div>
+        <div class="kicker">NOSSO UNIVERSO DIGITAL</div>
+        <h2>Produtos em destaque</h2>
+        <p class="section-description">Soluções digitais para a vida real.</p>
+      </div>
+    </div>
+
+    <div class="catalog">
+
+      
+
+    </div>
+  </section>
+
+  <section class="about" id="empresa">
+    <div class="container about-content">
+      <div class="kicker">SOBRE A ALTHÉRON</div>
+      <h2>Construindo possibilidades.</h2>
+      <p>
+        A ALTHÉRON GROUP desenvolve e reúne produtos digitais e soluções
+        que buscam tornar atividades do dia a dia mais simples,
+        organizadas e eficientes. Nossa proposta é transformar ideias
+        em ferramentas úteis, acessíveis e com qualidade.
+      </p>
+    </div>
+  </section>
+
+  <section class="support" id="suporte">
+    <div class="container">
+      <div class="kicker">ESTAMOS AQUI PARA AJUDAR</div>
+      <h2>Central de suporte</h2>
+      <p>
+        Precisa de informações sobre nossos produtos?<br>
+        Entre em contato com nossa equipe.
+      </p>
+
+      <div class="support-links">
+        <a class="btn btn-primary"
+           href="mailto:suporte.altherongroup@gmail.com">
+           ENVIAR E-MAIL
+        </a>
+        <a class="btn btn-secondary"
+           href="https://wa.me/5549991566614"
+           target="_blank" rel="noopener">
+           FALAR PELO WHATSAPP
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="brand">
+        <div class="logo">A</div>
+        <div>
+          <div class="brand-name">ALTHÉRON GROUP</div>
+          <div class="brand-sub">DIGITAL PRODUCTS & SOLUTIONS</div>
+        </div>
+      </div>
+
+      <div class="footer-copy">
+        © <span id="year"></span> ALTHÉRON GROUP.<br>
+        Todos os direitos reservados.
+      </div>
+    </div>
+
+    <div class="guidelines">
+      NOSSOS PRINCÍPIOS:
+      Qualidade • Utilidade • Transparência • Simplicidade •
+      Respeito ao consumidor • Privacidade e segurança • Evolução contínua.
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
